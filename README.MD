@@ -7,4 +7,4 @@ Computer Science and Informatics Engineering student at [Universidad Católica S
 - 🎨 Interested in web design, thoughtful interfaces, micro-interactions, and developer tools.
 - 🦀 Currently exploring Rust, systems programming, and software engineering.
 
-[Portfolio](https://ale0aranda.vercel.app) · [GitHub](https://github.com/ale0aranda) · [X](#Link) · [Email](alejandro.arancibia.aranda@gmail.com)
+[Portfolio](https://ale0aranda.vercel.app) · [GitHub](https://github.com/ale0aranda) · [X](https://x.com/ale0aranda) · [Email](alejandro.arancibia.aranda@gmail.com)
